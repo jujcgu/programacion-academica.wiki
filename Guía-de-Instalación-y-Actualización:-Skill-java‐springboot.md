@@ -1,5 +1,3 @@
-# Guía de Instalación y Actualización: Skill `java-springboot`
-
 Esta guía detalla cómo instalar, verificar, utilizar y mantener actualizada la skill **`java-springboot`** (`github/awesome-copilot`) para **Claude Code** y **Google Antigravity** en Windows.
 
 ---
